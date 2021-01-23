@@ -1,0 +1,3 @@
+Windows向け
+
+前提条件：GitBashを導入しておく
