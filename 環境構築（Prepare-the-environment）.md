@@ -8,10 +8,6 @@ Windows向け
 
 `The stream or file "/work/storage/logs/laravel.log" could not be opened in append mode: Failed to open stream: Permission denied`
 
-* laravel.logファイルが存在しないので、作成する
+* アクセスが拒否されるので権限を付与する
 
-`$ touch storage/logs/laravel.log`
-
-* 権限を変更する
-
-` chmod 777 storage/logs/laravel.log`
+`$ chmod 777 storage/ -R`
