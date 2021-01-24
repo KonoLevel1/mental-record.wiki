@@ -9,5 +9,8 @@ Windows向け
 `The stream or file "/work/storage/logs/laravel.log" could not be opened in append mode: Failed to open stream: Permission denied`
 
 * アクセスが拒否されるので権限を付与する
+* chmodコマンドは、権限（パーミッション）を設定するコマンド
+* 777は、所有者・グループ・その他を「７（読み込み、書き込み、実行）」に設定する
+* -Rは、ディレクトリ内部の全てのファイルを設定対象にしている
 
 `$ chmod 777 storage/ -R`
